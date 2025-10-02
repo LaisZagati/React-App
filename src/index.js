@@ -14,6 +14,9 @@ root.render(
         <h1>Weather App</h1>
         <Search />
       </div>
+      <footer>
+        <a href="https://github.com/LaisZagati/React-App">Hosted on Github</a>
+      </footer>
     </div>
   </StrictMode>
 );
